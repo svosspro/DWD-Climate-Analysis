@@ -376,6 +376,16 @@ fachliche Beurteilung.
 
 ------------------------------------------------------------------------
 
+**Lizenzen & Datenquellen**
+
+Dieses Repository verwendet getrennte Lizenzen für Code, Inhalte und Geodaten:
+
+* **Quellcode:** Lizenziert unter der [MIT License](LICENSE).
+* **Fachbeitrag & Texte:** Lizenziert unter [CC BY-SA 4.0](LICENSE-CONTENT).
+* **Geodaten (NUTS-Gebiete 1:250 000):** Die im Ordner `data/` enthaltenen Shapefiles stammen vom Bundesamt für Kartographie und Geodäsie (unverändert übernommen) und stehen unter der [Datenlizenz Deutschland – Namensnennung – Version 2.0](data/LICENSE-BKG.txt):
+  > © [BKG](https://bund.de) (2026) [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0), Datenquellen: https://geodatenzentrum.de
+* **Wetterdaten:** Die vom Skript abgerufenen Stationsdaten stammen vom [Deutschen Wetterdienst (DWD) – Climate Data Center (CDC)](https://opendata.dwd.de/) und unterliegen der Lizenz [CC BY 4.0](https://creativecommons.org).
+
 **Informationen zu Autoren**
 
 **Autor/in:** Sebastian Voß\
